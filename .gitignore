@@ -1,0 +1,4 @@
+# Written by Claude Code when the mod loads; regenerated on every machine.
+.claude-plugin/types/
+.DS_Store
+*.log

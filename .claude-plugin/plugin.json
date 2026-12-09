@@ -1,0 +1,7 @@
+{
+  "name": "usage-pace",
+  "version": "0.1.0",
+  "description": "Shows monthly Extra usage spend against a weekday-based pace, colored green, amber or red.",
+  "author": { "name": "Carlos Iribar" },
+  "types": "./types/index.d.ts"
+}

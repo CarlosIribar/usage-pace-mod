@@ -1,0 +1,8 @@
+{
+  "name": "usage-pace",
+  "owner": { "name": "Carlos Iribar" },
+  "metadata": {
+    "description": "A bar above the message box showing monthly Extra usage spend against a weekday pace."
+  },
+  "plugins": [{ "name": "usage-pace", "source": "./" }]
+}
